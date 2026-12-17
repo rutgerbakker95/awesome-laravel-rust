@@ -217,6 +217,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [13 years of Laravel, zero Rust: why I'm rewriting an app with AI agents](https://laravelrustdeveloper.com/blog/why-im-rewriting-an-app-in-laravel-rust/) - Josip Codes, 7 December 2026.
 - [Laravel Rust stats: downloads, GitHub stars and releases](https://rustlaravel.com/stats/) - rustlaravel.com, updated twice a day.
 - [Laravel Rust vs Loco vs Larust](https://rustlaravel.com/posts/laravel-rust-vs-loco-vs-larust/) - rustlaravel.com, 8 December 2026.
+- [What keeps a Laravel Cloud app awake](https://oxleaf.dev/blog/laravel-cloud-scale-to-zero) - Oxleaf, 13 December 2026.
 
 ---
 
